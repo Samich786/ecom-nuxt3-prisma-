@@ -12,8 +12,12 @@ export default defineNuxtConfig({
   ],
   shadcn: {
     prefix: '',
-    componentDir: './components/ui'
+    componentDir: './components/ui',
   },
+  components: [
+    '~/components',
+    '~/components/common',
+  ],
   runtimeConfig: {
     githubId: '',
     githubSecret: '',

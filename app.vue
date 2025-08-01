@@ -1,5 +1,11 @@
 <template>
   <div>
-    <Button>Click me</Button>
+    <Toaster />
+    <NuxtLayout>
+      <NuxtPage />
+    </NuxtLayout>
   </div>
 </template>
+
+<script setup lang="ts">
+</script>
